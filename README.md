@@ -24,8 +24,20 @@
 | [出典と設計上の位置づけ](skills/pbt-design/references/sources.md) | 原著論文、公式ドキュメント、このスキル独自の設計上の取り決め |
 | [評価シナリオ](evals/scenarios.md) | 再利用できるプロンプト、採点基準、改訂前後の比較手順 |
 
+## pbt-readability
+
+[`skills/pbt-readability`](skills/pbt-readability/) は、プロパティベーステストのコードを、読んだ人に入力の条件と期待する結果が伝わる形で書く・直す・レビューするスキルです。何を確かめるかは `pbt-design` で設計し、そのコードの読みやすさを `pbt-readability` で整えます。どちらも、ディレクトリ単体でコピーして使えます。
+
+> $pbt-readability を使って、tests/test_orders_properties.py を読みやすさの観点でレビューしてください。
+
+評価シナリオは [evals/pbt-readability-scenarios.md](evals/pbt-readability-scenarios.md) にあります。
+
 ## スキルの保守
 
 `SKILL.md` には検証対象を問わず使う手順を置きます。特定のフレームワークや分野に固有の詳細は、参照資料にまとめて入口からリンクします。変更時はプルリクエストに、変更の理由、影響を受けるシナリオ、確認方法を記録します。評価プロンプトと採点基準は、改訂前後で比較できるように管理します。
 
 参照 CLI が利用できる場合は `skills-ref validate skills/pbt-design` で形式を検証し、影響を受ける[評価シナリオ](evals/scenarios.md)でスキルの出力を確認します。 [Agent Skills の仕様とバリデーター](https://agentskills.io/specification)
+
+## ライセンス
+
+[MIT License](LICENSE) で公開しています。
